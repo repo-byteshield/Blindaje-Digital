@@ -1,0 +1,8 @@
+El módulo de Defensa contra Phishing mediante NLP es un componente avanzado del ecosistema Byte_Shield, desarrollado para interceptar y desarticular ataques de ingeniería social antes de que el factor humano se vea comprometido. A diferencia de los sistemas de seguridad estáticos, este script emplea algoritmos de Procesamiento de Lenguaje Natural para decodificar la intención psicológica detrás de un mensaje, identificando disparadores comunes de fraude como el sentido de urgencia, la intimidación o la suplantación de identidad corporativa. La herramienta complementa este análisis semántico con una inspección técnica de URLs, capaz de detectar patrones de ofuscación y el uso de infraestructuras maliciosas que suelen evadir las listas negras tradicionales mencionadas en el libro Blindaje Digital. Al integrar este recurso, los lectores no solo adquieren una herramienta de protección activa, sino que desarrollan una capacidad crítica para auditar la veracidad de las comunicaciones digitales en un entorno donde las amenazas evolucionan mediante el uso de inteligencia artificial generativa. Con esta entrega, Byte_Shield proporciona un escudo dinámico que empodera al usuario para blindar el eslabón más débil de la cadena de seguridad, transformando la sospecha intuitiva en una verificación técnica rigurosa y automatizada.
+
+Lo que este script enseña :
+Detección de "Urgency Bias": Cómo la IA puede detectar cuando un hacker intenta asustar al usuario.
+
+Análisis de URLs: Cómo los atacantes usan direcciones IP o palabras como "secure" para engañar.
+
+Hibridación: La importancia de combinar reglas lógicas (Regex) con inteligencia artificial (NLP) para una seguridad total.
