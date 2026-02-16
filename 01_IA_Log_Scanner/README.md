@@ -23,7 +23,7 @@ Si es un hacker: Verá algo como /login?user=admin' OR '1'='1 (un ataque de Inye
 Si la IA determina que hay un peligro, el script imprime una alerta visual en la pantalla resaltando el MOTIVO. Esto permite al administrador de Blindaje Digital tomar acciones inmediatas, como bloquear la IP del atacante.
 
 
-Escenarios de Amenaza Incluidos en :
+Escenarios de Amenaza Incluidos en access_Ejemplo_para_probar.log :
 Inyección SQL de Segundo Nivel: DROP TABLE users; — Un intento de destruir la base de datos de usuarios.
 
 Inyección de Comandos: ?cmd=whoami — Un atacante intentando ejecutar comandos directamente en el sistema operativo.
