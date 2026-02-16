@@ -23,6 +23,18 @@ Si es un hacker: Verá algo como /login?user=admin' OR '1'='1 (un ataque de Inye
 Si la IA determina que hay un peligro, el script imprime una alerta visual en la pantalla resaltando el MOTIVO. Esto permite al administrador de Blindaje Digital tomar acciones inmediatas, como bloquear la IP del atacante.
 
 
+Escenarios de Amenaza Incluidos en :
+Inyección SQL de Segundo Nivel: DROP TABLE users; — Un intento de destruir la base de datos de usuarios.
+
+Inyección de Comandos: ?cmd=whoami — Un atacante intentando ejecutar comandos directamente en el sistema operativo.
+
+Fuerza Bruta: Se simulan múltiples intentos fallidos de login desde la misma IP (5.188.210.101). La IA de Byte_Shield debería detectar la repetición sospechosa.
+
+Subida de Archivos Maliciosos: PUT /uploads/shell.php — Intento de subir una puerta trasera (backdoor).
+
+Escaneo de Vulnerabilidades Conocidas: Búsqueda de rutas críticas como /phpmyadmin/ o /wp-admin/.
+
+
 Lo que este código aporta a tus lectores:
 Ahorro de tiempo: No tienen que leer miles de líneas de texto a mano.
 
