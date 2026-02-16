@@ -21,3 +21,11 @@ Si es un hacker: Verá algo como /login?user=admin' OR '1'='1 (un ataque de Inye
 
 4. Generación de Alertas
 Si la IA determina que hay un peligro, el script imprime una alerta visual en la pantalla resaltando el MOTIVO. Esto permite al administrador de Blindaje Digital tomar acciones inmediatas, como bloquear la IP del atacante.
+
+
+Lo que este código aporta a tus lectores:
+Ahorro de tiempo: No tienen que leer miles de líneas de texto a mano.
+
+Precisión: La IA es excelente detectando anomalías sutiles en el texto.
+
+Flexibilidad: Funciona tanto con la API de OpenAI como con modelos locales para quienes priorizan la privacidad total de sus datos.
